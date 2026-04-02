@@ -1,4 +1,4 @@
-# Prácticas de Ciencia de Datos
+# Actividades de Ciencia de Datos
 Alumno: Esteban Gadacz
 
 Repositorio con las actividades de la materia Desarrollo de Sistemas de Inteligencia Artificial:
